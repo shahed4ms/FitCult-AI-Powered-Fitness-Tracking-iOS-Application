@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Fit Cult reads steps and workouts for your fitness log. With your permission, it also reads weight, body fat, lean body mass, and BMI from Apple Health for smart-scale trends.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Fit Cult saves the workout activity, time and duration that you choose to share with Apple Health and Fitness.</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBlack</string>
+	</dict>
+</dict>
+</plist>
